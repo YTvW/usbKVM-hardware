@@ -1,0 +1,18 @@
+### Missing 3D models - created on 2025-10-04 23:33
+### Printed by checking_3D_models plugin
+Board file: D:\yrjan\Documents\usbKVM\usbKVM.kicad_pcb
+3D missing models written to:
+D:\yrjan\Documents\usbKVM\usbKVM_missing3Dmodels.txt
+-------
+('J8', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_Audio.3dshapes\\Jack_3.5mm_CUI_SJ-3524-SMT_Horizontal.step')
+('Y1', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Crystal.3dshapes\\Crystal_SMD_FOX_FE-2Pin_7.5x5.0mm.step')
+('U2', '${KICAD8_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-10_3x3mm_P0.5mm.wrl')
+('J6', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_USB.3dshapes\\USB_A_Wuerth_614004134726_Horizontal.step')
+('J5', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_USB.3dshapes\\USB_A_Wuerth_614004134726_Horizontal.step')
+('J4', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_USB.3dshapes\\USB_A_Wuerth_614004134726_Horizontal.step')
+('J3', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_USB.3dshapes\\USB_A_Wuerth_614004134726_Horizontal.step')
+('J2', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_USB.3dshapes\\USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A.step')
+('J1', 'C:\\Program Files\\KiCad\\9.0\\share\\kicad\\3dmodels\\Connector_USB.3dshapes\\USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A.step')
+-------
+NUM of 3D missing models:9
+checked extensions ['.stp', '.step', '.stpZ']
